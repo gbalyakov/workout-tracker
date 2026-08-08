@@ -1,0 +1,226 @@
+{
+  "id": "session-d",
+  "name": "Session D",
+  "subtitle": "Step-Up • Inverted Row • Easy Engine",
+  "estimatedMinutes": 40,
+  "warmup": [
+    {
+      "name": "Seal → Down Dog Flow",
+      "phase": "Mobility 1/4",
+      "phaseType": "MOBILITY",
+      "durationSeconds": 60,
+      "notes": "5 reps • 5s hold each pose"
+    },
+    {
+      "name": "World's Greatest Stretch",
+      "phase": "Mobility 2/4",
+      "phaseType": "MOBILITY",
+      "durationSeconds": 75,
+      "notes": "5 each side • Lunge, rotate, reach"
+    },
+    {
+      "name": "Hip 90-90 Switches",
+      "phase": "Mobility 3/4",
+      "phaseType": "MOBILITY",
+      "durationSeconds": 45,
+      "notes": "8 each side • Swivel knees L/R"
+    },
+    {
+      "name": "Shoulder Pass-Throughs",
+      "phase": "Mobility 4/4",
+      "phaseType": "MOBILITY",
+      "durationSeconds": 30,
+      "notes": "10 reps • Wide grip, slow"
+    },
+    {
+      "name": "Machine Cals",
+      "phase": "Activation 1/4",
+      "phaseType": "ACTIVATION",
+      "durationSeconds": 180,
+      "notes": "Any machine • Easy • Nasal breathing"
+    },
+    {
+      "name": "Bodyweight Box Step-Ups",
+      "phase": "Activation 2/4",
+      "phaseType": "ACTIVATION",
+      "durationSeconds": 40,
+      "notes": "6 each leg • Low box • Find rhythm"
+    },
+    {
+      "name": "Glute Bridges",
+      "phase": "Activation 3/4",
+      "phaseType": "ACTIVATION",
+      "durationSeconds": 30,
+      "notes": "10 reps • 2s hold at top"
+    },
+    {
+      "name": "Band Pull-Aparts + Shrugs",
+      "phase": "Activation 4/4",
+      "phaseType": "ACTIVATION",
+      "durationSeconds": 30,
+      "notes": "10 each • Wake shoulders • Wrestling side"
+    }
+  ],
+  "main": [
+    {
+      "name": "DB Box Step-Ups",
+      "phase": "Block 1 • Step-Up",
+      "phaseType": "STRENGTH",
+      "set": 1,
+      "totalSets": 5,
+      "reps": "6/leg",
+      "weight": "BW",
+      "restSeconds": 100,
+      "notes": "Calibration set • Knee-height box • Control down"
+    },
+    {
+      "name": "DB Box Step-Ups",
+      "phase": "Block 1 • Step-Up",
+      "phaseType": "STRENGTH",
+      "set": 2,
+      "totalSets": 5,
+      "reps": "6/leg",
+      "weight": "2x8kg",
+      "restSeconds": 100,
+      "notes": "Set 1 shaky? Stay bodyweight"
+    },
+    {
+      "name": "DB Box Step-Ups",
+      "phase": "Block 1 • Step-Up",
+      "phaseType": "STRENGTH",
+      "set": 3,
+      "totalSets": 5,
+      "reps": "6/leg",
+      "weight": "2x8kg",
+      "restSeconds": 100,
+      "notes": "2x8kg is the cap • Drive through the heel"
+    },
+    {
+      "name": "DB Box Step-Ups",
+      "phase": "Block 1 • Step-Up",
+      "phaseType": "STRENGTH",
+      "set": 4,
+      "totalSets": 5,
+      "reps": "6/leg",
+      "weight": "2x8kg",
+      "restSeconds": 100,
+      "notes": "Step down slow • No jumping off"
+    },
+    {
+      "name": "DB Box Step-Ups",
+      "phase": "Block 1 • Step-Up",
+      "phaseType": "STRENGTH",
+      "set": 5,
+      "totalSets": 5,
+      "reps": "6/leg",
+      "weight": "2x8kg",
+      "restSeconds": 120,
+      "notes": "Last set • Then set a bar for rows"
+    },
+    {
+      "name": "Inverted Row",
+      "phase": "Block 2 • Pull",
+      "phaseType": "STRENGTH",
+      "set": 1,
+      "totalSets": 5,
+      "reps": "8",
+      "weight": "BW",
+      "restSeconds": 100,
+      "notes": "Calibration set • Steeper angle = easier"
+    },
+    {
+      "name": "Inverted Row",
+      "phase": "Block 2 • Pull",
+      "phaseType": "STRENGTH",
+      "set": 2,
+      "totalSets": 5,
+      "reps": "8",
+      "weight": "BW",
+      "restSeconds": 100,
+      "notes": "Chest to bar • Squeeze shoulder blades"
+    },
+    {
+      "name": "Inverted Row",
+      "phase": "Block 2 • Pull",
+      "phaseType": "STRENGTH",
+      "set": 3,
+      "totalSets": 5,
+      "reps": "8",
+      "weight": "BW",
+      "restSeconds": 100,
+      "notes": "8 got hard? Walk feet back, keep going"
+    },
+    {
+      "name": "Inverted Row",
+      "phase": "Block 2 • Pull",
+      "phaseType": "STRENGTH",
+      "set": 4,
+      "totalSets": 5,
+      "reps": "8",
+      "weight": "BW",
+      "restSeconds": 100,
+      "notes": "2-3 reps always in the tank"
+    },
+    {
+      "name": "Inverted Row",
+      "phase": "Block 2 • Pull",
+      "phaseType": "STRENGTH",
+      "set": 5,
+      "totalSets": 5,
+      "reps": "8",
+      "weight": "BW",
+      "restSeconds": 120,
+      "notes": "Last set • Session already counts"
+    },
+    {
+      "name": "Easy Machine Cals",
+      "phase": "Engine • OPTIONAL",
+      "phaseType": "CONDITIONING",
+      "set": 1,
+      "totalSets": 5,
+      "durationSeconds": 40,
+      "restSeconds": 80,
+      "notes": "OPTIONAL • Skipping still = complete"
+    },
+    {
+      "name": "Easy Machine Cals",
+      "phase": "Engine • OPTIONAL",
+      "phaseType": "CONDITIONING",
+      "set": 2,
+      "totalSets": 5,
+      "durationSeconds": 40,
+      "restSeconds": 80,
+      "notes": "Nasal breathing only • Your pace"
+    },
+    {
+      "name": "Easy Machine Cals",
+      "phase": "Engine • OPTIONAL",
+      "phaseType": "CONDITIONING",
+      "set": 3,
+      "totalSets": 5,
+      "durationSeconds": 40,
+      "restSeconds": 80,
+      "notes": "Can't nose-breathe? Too fast, slow down"
+    },
+    {
+      "name": "Easy Machine Cals",
+      "phase": "Engine • OPTIONAL",
+      "phaseType": "CONDITIONING",
+      "set": 4,
+      "totalSets": 5,
+      "durationSeconds": 40,
+      "restSeconds": 80,
+      "notes": "Different machine each round if you like"
+    },
+    {
+      "name": "Easy Machine Cals",
+      "phase": "Engine • OPTIONAL",
+      "phaseType": "CONDITIONING",
+      "set": 5,
+      "totalSets": 5,
+      "durationSeconds": 40,
+      "restSeconds": 0,
+      "notes": "DONE • Walk out wanting more"
+    }
+  ]
+}
