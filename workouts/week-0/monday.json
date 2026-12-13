@@ -71,7 +71,7 @@
       "reps": "10",
       "weight": "Sled",
       "restSeconds": 90,
-      "notes": "Warm-up set, no plates • 3s down • Heels down, back flat"
+      "notes": "Warm-up, no plates • 3s down • Alt: back squat 20kg (rack, pins set) or leg press"
     },
     {
       "name": "Hack Squat",
@@ -82,7 +82,7 @@
       "reps": "10",
       "weight": "Add plates",
       "restSeconds": 90,
-      "notes": "Add until a set leaves 3 in the tank"
+      "notes": "Add until a set leaves 3 in the tank • Back squat: 40kg"
     },
     {
       "name": "Hack Squat",
@@ -93,7 +93,7 @@
       "reps": "10",
       "weight": "Working",
       "restSeconds": 90,
-      "notes": "3 in the tank • 3s down • As deep as heels and back allow"
+      "notes": "3 in the tank • Heels down, back flat • Back squat: 50-60kg"
     },
     {
       "name": "Hack Squat",
@@ -104,7 +104,7 @@
       "reps": "10",
       "weight": "Working",
       "restSeconds": 90,
-      "notes": "Last set • Write down the weight"
+      "notes": "Last set • Back squat cap 60kg • Write down the weight"
     },
     {
       "name": "Seated DB Press",
@@ -115,7 +115,7 @@
       "reps": "10",
       "weight": "2x10kg",
       "restSeconds": 75,
-      "notes": "Calibration • Upright bench, back supported • 3s down"
+      "notes": "Calibration • Back supported • 3s down • Alt: machine shoulder press"
     },
     {
       "name": "Seated DB Press",
@@ -145,7 +145,7 @@
       "phaseType": "CONDITIONING",
       "durationSeconds": 60,
       "restSeconds": 0,
-      "notes": "Round 1/5 • Easy to moderate • Rower if taken • HR under 165"
+      "notes": "Round 1/5 • Easy to moderate • Alt: rower, then air bike • HR under 165"
     },
     {
       "name": "Sit-Ups",
@@ -156,7 +156,7 @@
       "reps": "10",
       "weight": "BW",
       "restSeconds": 45,
-      "notes": "On the floor next to the ski erg"
+      "notes": "On the floor by the machine • Lower back complains? 10 dead bugs"
     },
     {
       "name": "Ski Erg",
@@ -164,7 +164,7 @@
       "phaseType": "CONDITIONING",
       "durationSeconds": 60,
       "restSeconds": 0,
-      "notes": "Round 2/5 • Easy to moderate • Rower if taken • HR under 165"
+      "notes": "Round 2/5 • Easy to moderate • Alt: rower, then air bike • HR under 165"
     },
     {
       "name": "Sit-Ups",
@@ -175,7 +175,7 @@
       "reps": "10",
       "weight": "BW",
       "restSeconds": 45,
-      "notes": "On the floor next to the ski erg"
+      "notes": "On the floor by the machine • Lower back complains? 10 dead bugs"
     },
     {
       "name": "Ski Erg",
@@ -183,7 +183,7 @@
       "phaseType": "CONDITIONING",
       "durationSeconds": 60,
       "restSeconds": 0,
-      "notes": "Round 3/5 • Easy to moderate • Rower if taken • HR under 165"
+      "notes": "Round 3/5 • Easy to moderate • Alt: rower, then air bike • HR under 165"
     },
     {
       "name": "Sit-Ups",
@@ -194,7 +194,7 @@
       "reps": "10",
       "weight": "BW",
       "restSeconds": 45,
-      "notes": "On the floor next to the ski erg"
+      "notes": "On the floor by the machine • Lower back complains? 10 dead bugs"
     },
     {
       "name": "Ski Erg",
@@ -202,7 +202,7 @@
       "phaseType": "CONDITIONING",
       "durationSeconds": 60,
       "restSeconds": 0,
-      "notes": "Round 4/5 • Easy to moderate • Rower if taken • HR under 165"
+      "notes": "Round 4/5 • Easy to moderate • Alt: rower, then air bike • HR under 165"
     },
     {
       "name": "Sit-Ups",
@@ -213,7 +213,7 @@
       "reps": "10",
       "weight": "BW",
       "restSeconds": 45,
-      "notes": "On the floor next to the ski erg"
+      "notes": "On the floor by the machine • Lower back complains? 10 dead bugs"
     },
     {
       "name": "Ski Erg",
@@ -221,7 +221,7 @@
       "phaseType": "CONDITIONING",
       "durationSeconds": 60,
       "restSeconds": 0,
-      "notes": "Round 5/5 • Easy to moderate • Rower if taken • HR under 165"
+      "notes": "Round 5/5 • Easy to moderate • Alt: rower, then air bike • HR under 165"
     },
     {
       "name": "Sit-Ups",
@@ -232,7 +232,7 @@
       "reps": "10",
       "weight": "BW",
       "restSeconds": 30,
-      "notes": "On the floor next to the ski erg"
+      "notes": "On the floor by the machine • Lower back complains? 10 dead bugs"
     },
     {
       "name": "Couch Stretch",
@@ -240,7 +240,7 @@
       "phaseType": "MOBILITY",
       "durationSeconds": 90,
       "restSeconds": 0,
-      "notes": "45s each side"
+      "notes": "45s each side • Alt: half-kneeling hip flexor stretch"
     },
     {
       "name": "Pigeon Stretch",
@@ -248,7 +248,7 @@
       "phaseType": "MOBILITY",
       "durationSeconds": 90,
       "restSeconds": 0,
-      "notes": "45s each side"
+      "notes": "45s each side • Alt: figure-4, lying on your back"
     },
     {
       "name": "Prayer Stretch",
@@ -256,7 +256,7 @@
       "phaseType": "MOBILITY",
       "durationSeconds": 45,
       "restSeconds": 0,
-      "notes": "Hands together, forearms down • Breathe"
+      "notes": "Kneel, elbows on a bench, palms together • Sit back, chest down • Alt: child's pose"
     }
   ]
 }
