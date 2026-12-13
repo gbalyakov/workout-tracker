@@ -1,0 +1,262 @@
+{
+  "id": "w0-mon",
+  "name": "W0 Mon",
+  "subtitle": "Hack Squat • DB Press • Ski Erg",
+  "estimatedMinutes": 46,
+  "warmup": [
+    {
+      "name": "Easy Machine",
+      "phase": "Warm-Up • Machine",
+      "phaseType": "ACTIVATION",
+      "durationSeconds": 180,
+      "restSeconds": 0,
+      "notes": "Any machine • Easy • Nose breathing"
+    },
+    {
+      "name": "Seal → Down Dog Flow",
+      "phase": "Mobility 1/4",
+      "phaseType": "MOBILITY",
+      "durationSeconds": 60,
+      "restSeconds": 0,
+      "notes": "5 reps • Fist if the finger dislikes a flat hand"
+    },
+    {
+      "name": "World's Greatest Stretch",
+      "phase": "Mobility 2/4",
+      "phaseType": "MOBILITY",
+      "durationSeconds": 75,
+      "restSeconds": 0,
+      "notes": "3 each side • Lunge, rotate, reach"
+    },
+    {
+      "name": "Hip 90-90 Switches",
+      "phase": "Mobility 3/4",
+      "phaseType": "MOBILITY",
+      "durationSeconds": 45,
+      "restSeconds": 0,
+      "notes": "5 each side"
+    },
+    {
+      "name": "Thoracic Rotations",
+      "phase": "Mobility 4/4",
+      "phaseType": "MOBILITY",
+      "durationSeconds": 45,
+      "restSeconds": 0,
+      "notes": "5 each side • On all fours"
+    },
+    {
+      "name": "Bodyweight Squats",
+      "phase": "Drills 1/2",
+      "phaseType": "ACTIVATION",
+      "durationSeconds": 45,
+      "restSeconds": 0,
+      "notes": "10 reps • 3s down"
+    },
+    {
+      "name": "Reverse Lunges",
+      "phase": "Drills 2/2",
+      "phaseType": "ACTIVATION",
+      "durationSeconds": 45,
+      "restSeconds": 0,
+      "notes": "5 each leg • Then walk to the hack squat"
+    }
+  ],
+  "main": [
+    {
+      "name": "Hack Squat",
+      "phase": "Block 1 • Hack Squat",
+      "phaseType": "STRENGTH",
+      "set": 1,
+      "totalSets": 4,
+      "reps": "10",
+      "weight": "Sled",
+      "restSeconds": 90,
+      "notes": "Warm-up set, no plates • 3s down • Heels down, back flat"
+    },
+    {
+      "name": "Hack Squat",
+      "phase": "Block 1 • Hack Squat",
+      "phaseType": "STRENGTH",
+      "set": 2,
+      "totalSets": 4,
+      "reps": "10",
+      "weight": "Add plates",
+      "restSeconds": 90,
+      "notes": "Add until a set leaves 3 in the tank"
+    },
+    {
+      "name": "Hack Squat",
+      "phase": "Block 1 • Hack Squat",
+      "phaseType": "STRENGTH",
+      "set": 3,
+      "totalSets": 4,
+      "reps": "10",
+      "weight": "Working",
+      "restSeconds": 90,
+      "notes": "3 in the tank • 3s down • As deep as heels and back allow"
+    },
+    {
+      "name": "Hack Squat",
+      "phase": "Block 1 • Hack Squat",
+      "phaseType": "STRENGTH",
+      "set": 4,
+      "totalSets": 4,
+      "reps": "10",
+      "weight": "Working",
+      "restSeconds": 90,
+      "notes": "Last set • Write down the weight"
+    },
+    {
+      "name": "Seated DB Press",
+      "phase": "Block 2 • DB Press",
+      "phaseType": "STRENGTH",
+      "set": 1,
+      "totalSets": 3,
+      "reps": "10",
+      "weight": "2x10kg",
+      "restSeconds": 75,
+      "notes": "Calibration • Upright bench, back supported • 3s down"
+    },
+    {
+      "name": "Seated DB Press",
+      "phase": "Block 2 • DB Press",
+      "phaseType": "STRENGTH",
+      "set": 2,
+      "totalSets": 3,
+      "reps": "10",
+      "weight": "2x12.5kg",
+      "restSeconds": 75,
+      "notes": "5+ left on set 1 = 12.5kg • Under 3 = stay 10kg"
+    },
+    {
+      "name": "Seated DB Press",
+      "phase": "Block 2 • DB Press",
+      "phaseType": "STRENGTH",
+      "set": 3,
+      "totalSets": 3,
+      "reps": "10",
+      "weight": "2x12.5kg",
+      "restSeconds": 75,
+      "notes": "Last set • Finger sore? Stop and note it • Walk to the ski erg"
+    },
+    {
+      "name": "Ski Erg",
+      "phase": "Block 3 • Ski + Sit-Ups",
+      "phaseType": "CONDITIONING",
+      "durationSeconds": 60,
+      "restSeconds": 0,
+      "notes": "Round 1/5 • Easy to moderate • Rower if taken • HR under 165"
+    },
+    {
+      "name": "Sit-Ups",
+      "phase": "Block 3 • Ski + Sit-Ups",
+      "phaseType": "CONDITIONING",
+      "set": 1,
+      "totalSets": 5,
+      "reps": "10",
+      "weight": "BW",
+      "restSeconds": 45,
+      "notes": "On the floor next to the ski erg"
+    },
+    {
+      "name": "Ski Erg",
+      "phase": "Block 3 • Ski + Sit-Ups",
+      "phaseType": "CONDITIONING",
+      "durationSeconds": 60,
+      "restSeconds": 0,
+      "notes": "Round 2/5 • Easy to moderate • Rower if taken • HR under 165"
+    },
+    {
+      "name": "Sit-Ups",
+      "phase": "Block 3 • Ski + Sit-Ups",
+      "phaseType": "CONDITIONING",
+      "set": 2,
+      "totalSets": 5,
+      "reps": "10",
+      "weight": "BW",
+      "restSeconds": 45,
+      "notes": "On the floor next to the ski erg"
+    },
+    {
+      "name": "Ski Erg",
+      "phase": "Block 3 • Ski + Sit-Ups",
+      "phaseType": "CONDITIONING",
+      "durationSeconds": 60,
+      "restSeconds": 0,
+      "notes": "Round 3/5 • Easy to moderate • Rower if taken • HR under 165"
+    },
+    {
+      "name": "Sit-Ups",
+      "phase": "Block 3 • Ski + Sit-Ups",
+      "phaseType": "CONDITIONING",
+      "set": 3,
+      "totalSets": 5,
+      "reps": "10",
+      "weight": "BW",
+      "restSeconds": 45,
+      "notes": "On the floor next to the ski erg"
+    },
+    {
+      "name": "Ski Erg",
+      "phase": "Block 3 • Ski + Sit-Ups",
+      "phaseType": "CONDITIONING",
+      "durationSeconds": 60,
+      "restSeconds": 0,
+      "notes": "Round 4/5 • Easy to moderate • Rower if taken • HR under 165"
+    },
+    {
+      "name": "Sit-Ups",
+      "phase": "Block 3 • Ski + Sit-Ups",
+      "phaseType": "CONDITIONING",
+      "set": 4,
+      "totalSets": 5,
+      "reps": "10",
+      "weight": "BW",
+      "restSeconds": 45,
+      "notes": "On the floor next to the ski erg"
+    },
+    {
+      "name": "Ski Erg",
+      "phase": "Block 3 • Ski + Sit-Ups",
+      "phaseType": "CONDITIONING",
+      "durationSeconds": 60,
+      "restSeconds": 0,
+      "notes": "Round 5/5 • Easy to moderate • Rower if taken • HR under 165"
+    },
+    {
+      "name": "Sit-Ups",
+      "phase": "Block 3 • Ski + Sit-Ups",
+      "phaseType": "CONDITIONING",
+      "set": 5,
+      "totalSets": 5,
+      "reps": "10",
+      "weight": "BW",
+      "restSeconds": 30,
+      "notes": "On the floor next to the ski erg"
+    },
+    {
+      "name": "Couch Stretch",
+      "phase": "Cool-Down 1/3",
+      "phaseType": "MOBILITY",
+      "durationSeconds": 90,
+      "restSeconds": 0,
+      "notes": "45s each side"
+    },
+    {
+      "name": "Pigeon Stretch",
+      "phase": "Cool-Down 2/3",
+      "phaseType": "MOBILITY",
+      "durationSeconds": 90,
+      "restSeconds": 0,
+      "notes": "45s each side"
+    },
+    {
+      "name": "Prayer Stretch",
+      "phase": "Cool-Down 3/3",
+      "phaseType": "MOBILITY",
+      "durationSeconds": 45,
+      "restSeconds": 0,
+      "notes": "Hands together, forearms down • Breathe"
+    }
+  ]
+}
