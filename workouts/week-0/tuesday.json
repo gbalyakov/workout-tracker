@@ -1,0 +1,297 @@
+{
+  "id": "w0-tue",
+  "name": "W0 Tue",
+  "subtitle": "Boxes • Machines • Core",
+  "estimatedMinutes": 44,
+  "warmup": [
+    {
+      "name": "Easy Rower",
+      "phase": "Warm-Up • Machine",
+      "phaseType": "ACTIVATION",
+      "durationSeconds": 180,
+      "restSeconds": 0,
+      "notes": "Easiest pace you can hold • A warm-up, not a set • Alt: air bike"
+    },
+    {
+      "name": "Seal → Down Dog Flow",
+      "phase": "Mobility 1/4",
+      "phaseType": "MOBILITY",
+      "durationSeconds": 60,
+      "restSeconds": 0,
+      "notes": "5 reps • Fist if the finger dislikes a flat hand"
+    },
+    {
+      "name": "World's Greatest Stretch",
+      "phase": "Mobility 2/4",
+      "phaseType": "MOBILITY",
+      "durationSeconds": 75,
+      "restSeconds": 0,
+      "notes": "3 each side • Lunge, rotate, reach"
+    },
+    {
+      "name": "Hip 90-90 Switches",
+      "phase": "Mobility 3/4",
+      "phaseType": "MOBILITY",
+      "durationSeconds": 45,
+      "restSeconds": 0,
+      "notes": "5 each side"
+    },
+    {
+      "name": "Thoracic Rotations",
+      "phase": "Mobility 4/4",
+      "phaseType": "MOBILITY",
+      "durationSeconds": 45,
+      "restSeconds": 0,
+      "notes": "5 each side • On all fours"
+    },
+    {
+      "name": "Bodyweight Squats",
+      "phase": "Drills 1/3",
+      "phaseType": "ACTIVATION",
+      "durationSeconds": 45,
+      "restSeconds": 0,
+      "notes": "10 reps • Brace before each one, like hack squat sets 3-4"
+    },
+    {
+      "name": "Reverse Lunges",
+      "phase": "Drills 2/3",
+      "phaseType": "ACTIVATION",
+      "durationSeconds": 45,
+      "restSeconds": 0,
+      "notes": "5 each leg"
+    },
+    {
+      "name": "Calf Raises",
+      "phase": "Drills 3/3",
+      "phaseType": "ACTIVATION",
+      "durationSeconds": 30,
+      "restSeconds": 0,
+      "notes": "10 reps • Ankles ready for the jumps • Then walk to the boxes"
+    }
+  ],
+  "main": [
+    {
+      "name": "Box Step-Ups",
+      "phase": "Block 1 • Boxes",
+      "phaseType": "CONDITIONING",
+      "set": 1,
+      "totalSets": 5,
+      "reps": "5/leg",
+      "weight": "50cm box",
+      "restSeconds": 0,
+      "notes": "Alt: 40cm box if legs are sore • Reverse lunges if no box is free"
+    },
+    {
+      "name": "Box Jumps",
+      "phase": "Block 1 • Boxes",
+      "phaseType": "CONDITIONING",
+      "set": 1,
+      "totalSets": 5,
+      "reps": "3",
+      "weight": "50cm box",
+      "restSeconds": 60,
+      "notes": "Soft landing, knees over toes • Step down • Breathe naturally • Alt: lower box or squat jumps"
+    },
+    {
+      "name": "Box Step-Ups",
+      "phase": "Block 1 • Boxes",
+      "phaseType": "CONDITIONING",
+      "set": 2,
+      "totalSets": 5,
+      "reps": "5/leg",
+      "weight": "50cm box",
+      "restSeconds": 0,
+      "notes": "Alt: 40cm box if legs are sore • Reverse lunges if no box is free"
+    },
+    {
+      "name": "Box Jumps",
+      "phase": "Block 1 • Boxes",
+      "phaseType": "CONDITIONING",
+      "set": 2,
+      "totalSets": 5,
+      "reps": "3",
+      "weight": "50cm box",
+      "restSeconds": 60,
+      "notes": "Soft landing, knees over toes • Step down • Breathe naturally • Alt: lower box or squat jumps"
+    },
+    {
+      "name": "Box Step-Ups",
+      "phase": "Block 1 • Boxes",
+      "phaseType": "CONDITIONING",
+      "set": 3,
+      "totalSets": 5,
+      "reps": "5/leg",
+      "weight": "50cm box",
+      "restSeconds": 0,
+      "notes": "Alt: 40cm box if legs are sore • Reverse lunges if no box is free"
+    },
+    {
+      "name": "Box Jumps",
+      "phase": "Block 1 • Boxes",
+      "phaseType": "CONDITIONING",
+      "set": 3,
+      "totalSets": 5,
+      "reps": "3",
+      "weight": "50cm box",
+      "restSeconds": 60,
+      "notes": "Soft landing, knees over toes • Step down • Breathe naturally • Alt: lower box or squat jumps"
+    },
+    {
+      "name": "Box Step-Ups",
+      "phase": "Block 1 • Boxes",
+      "phaseType": "CONDITIONING",
+      "set": 4,
+      "totalSets": 5,
+      "reps": "5/leg",
+      "weight": "50cm box",
+      "restSeconds": 0,
+      "notes": "Alt: 40cm box if legs are sore • Reverse lunges if no box is free"
+    },
+    {
+      "name": "Box Jumps",
+      "phase": "Block 1 • Boxes",
+      "phaseType": "CONDITIONING",
+      "set": 4,
+      "totalSets": 5,
+      "reps": "3",
+      "weight": "50cm box",
+      "restSeconds": 60,
+      "notes": "Soft landing, knees over toes • Step down • Breathe naturally • Alt: lower box or squat jumps"
+    },
+    {
+      "name": "Box Step-Ups",
+      "phase": "Block 1 • Boxes",
+      "phaseType": "CONDITIONING",
+      "set": 5,
+      "totalSets": 5,
+      "reps": "5/leg",
+      "weight": "50cm box",
+      "restSeconds": 0,
+      "notes": "Alt: 40cm box if legs are sore • Reverse lunges if no box is free"
+    },
+    {
+      "name": "Box Jumps",
+      "phase": "Block 1 • Boxes",
+      "phaseType": "CONDITIONING",
+      "set": 5,
+      "totalSets": 5,
+      "reps": "3",
+      "weight": "50cm box",
+      "restSeconds": 90,
+      "notes": "Soft landing, knees over toes • Step down • Breathe naturally • Alt: lower box or squat jumps • Then walk to the machines"
+    },
+    {
+      "name": "Rower",
+      "phase": "Block 2 • Machines",
+      "phaseType": "CONDITIONING",
+      "durationSeconds": 180,
+      "restSeconds": 0,
+      "notes": "12 min, no rest • Steady, nose breathing • HR under 160 • Alt: other rower or spin bike"
+    },
+    {
+      "name": "Air Bike",
+      "phase": "Block 2 • Machines",
+      "phaseType": "CONDITIONING",
+      "durationSeconds": 180,
+      "restSeconds": 0,
+      "notes": "Steady • Alt: spin bike"
+    },
+    {
+      "name": "Ski Erg",
+      "phase": "Block 2 • Machines",
+      "phaseType": "CONDITIONING",
+      "durationSeconds": 180,
+      "restSeconds": 0,
+      "notes": "Level 1 • Go slowest here • Alt: air bike, or rower if the finger dislikes the pull"
+    },
+    {
+      "name": "Rower",
+      "phase": "Block 2 • Machines",
+      "phaseType": "CONDITIONING",
+      "durationSeconds": 180,
+      "restSeconds": 30,
+      "notes": "Steady • Then core on the floor next to the machines"
+    },
+    {
+      "name": "Forearm Plank",
+      "phase": "Block 3 • Core",
+      "phaseType": "ACCESSORY",
+      "durationSeconds": 30,
+      "restSeconds": 0,
+      "notes": "Round 1/3 • Slow breaths, stomach tight • Alt: knees down when hips sag"
+    },
+    {
+      "name": "Dead Bugs",
+      "phase": "Block 3 • Core",
+      "phaseType": "ACCESSORY",
+      "set": 1,
+      "totalSets": 3,
+      "reps": "5/side",
+      "weight": "BW",
+      "restSeconds": 30,
+      "notes": "Slow • Breathe out as arm and leg lower, back pressed down • Alt: heel taps"
+    },
+    {
+      "name": "Forearm Plank",
+      "phase": "Block 3 • Core",
+      "phaseType": "ACCESSORY",
+      "durationSeconds": 30,
+      "restSeconds": 0,
+      "notes": "Round 2/3 • Slow breaths, stomach tight • Alt: knees down when hips sag"
+    },
+    {
+      "name": "Dead Bugs",
+      "phase": "Block 3 • Core",
+      "phaseType": "ACCESSORY",
+      "set": 2,
+      "totalSets": 3,
+      "reps": "5/side",
+      "weight": "BW",
+      "restSeconds": 30,
+      "notes": "Slow • Breathe out as arm and leg lower, back pressed down • Alt: heel taps"
+    },
+    {
+      "name": "Forearm Plank",
+      "phase": "Block 3 • Core",
+      "phaseType": "ACCESSORY",
+      "durationSeconds": 30,
+      "restSeconds": 0,
+      "notes": "Round 3/3 • Slow breaths, stomach tight • Alt: knees down when hips sag"
+    },
+    {
+      "name": "Dead Bugs",
+      "phase": "Block 3 • Core",
+      "phaseType": "ACCESSORY",
+      "set": 3,
+      "totalSets": 3,
+      "reps": "5/side",
+      "weight": "BW",
+      "restSeconds": 30,
+      "notes": "Slow • Breathe out as arm and leg lower, back pressed down • Alt: heel taps"
+    },
+    {
+      "name": "Couch Stretch",
+      "phase": "Cool-Down 1/3",
+      "phaseType": "MOBILITY",
+      "durationSeconds": 90,
+      "restSeconds": 0,
+      "notes": "45s each side • Alt: half-kneeling hip flexor stretch"
+    },
+    {
+      "name": "Calf Stretch",
+      "phase": "Cool-Down 2/3",
+      "phaseType": "MOBILITY",
+      "durationSeconds": 90,
+      "restSeconds": 0,
+      "notes": "Against a wall, 45s each side • Alt: heels off a step or plate"
+    },
+    {
+      "name": "Frog Stretch",
+      "phase": "Cool-Down 3/3",
+      "phaseType": "MOBILITY",
+      "durationSeconds": 45,
+      "restSeconds": 0,
+      "notes": "Knees wide, sit hips back • Alt: butterfly, sitting up"
+    }
+  ]
+}
