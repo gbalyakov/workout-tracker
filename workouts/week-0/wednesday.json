@@ -9,6 +9,7 @@
   "blocks": [
     {
       "name": "Warm-Up • Rower",
+      "intro": "Rower or air bike, whichever is free. Damper low, easy pace.",
       "type": "ACTIVATION",
       "hrCapBpm": 135,
       "exercises": [
@@ -21,6 +22,7 @@
     },
     {
       "name": "Mobility",
+      "intro": "Find floor space. Let your heart rate settle before the first flow.",
       "type": "MOBILITY",
       "hrCapBpm": 135,
       "exercises": [
@@ -48,6 +50,7 @@
     },
     {
       "name": "Drills",
+      "intro": "Bodyweight, over by the bench — you load it straight after.",
       "type": "ACTIVATION",
       "hrCapBpm": 140,
       "exercises": [
@@ -62,6 +65,7 @@
     },
     {
       "name": "Block 1 • Bench",
+      "intro": "Bar, clips, and safety arms set below chest height. Empty bar first.",
       "type": "STRENGTH",
       "hrCapBpm": 160,
       "exercises": [
@@ -92,6 +96,7 @@
     },
     {
       "name": "Block 2 • Cable Row",
+      "intro": "V-handle on the low pulley, 30-35kg. Feet braced, knees soft.",
       "type": "STRENGTH",
       "hrCapBpm": 155,
       "exercises": [
@@ -117,6 +122,7 @@
     },
     {
       "name": "Block 3 • Air Bike + Squats",
+      "intro": "Air bike with clear floor beside it — alternate without moving.",
       "type": "CONDITIONING",
       "rounds": 5,
       "restBetweenRounds": 45,
@@ -138,6 +144,7 @@
     },
     {
       "name": "Cool-Down",
+      "intro": "Doorway or a rack upright, then the floor. Aim to leave under 120.",
       "type": "MOBILITY",
       "section": "MAIN",
       "exercises": [
