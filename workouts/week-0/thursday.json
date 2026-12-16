@@ -1,0 +1,146 @@
+{
+  "schema": 2,
+  "id": "w0-thu",
+  "name": "W0 Thu",
+  "date": "2026-12-17",
+  "subtitle": "4 Machines • Core",
+  "estimatedMinutes": 44,
+  "hrCapBpm": 165,
+  "blocks": [
+    {
+      "name": "Warm-Up • Rower",
+      "intro": "Rower, or the air bike if they're taken. Damper low, straps snug.",
+      "type": "ACTIVATION",
+      "hrCapBpm": 135,
+      "exercises": [
+        {
+          "name": "Easy Rower",
+          "duration": 180,
+          "notes": "Target 125-135 • Out as you push, in as you slide forward • Alt: air bike"
+        }
+      ]
+    },
+    {
+      "name": "Mobility",
+      "intro": "Clear floor space near the machines, with a mat if there's one.",
+      "type": "MOBILITY",
+      "hrCapBpm": 135,
+      "exercises": [
+        {
+          "name": "Seal → Down Dog Flow",
+          "duration": 60,
+          "notes": "5 reps • Slow breaths • Fist if the finger dislikes a flat hand"
+        },
+        {
+          "name": "World's Greatest Stretch",
+          "duration": 75,
+          "notes": "3 each side • Lunge, rotate, reach"
+        },
+        {
+          "name": "Hip 90-90 Switches",
+          "duration": 45,
+          "notes": "5 each side"
+        },
+        {
+          "name": "Thoracic Rotations",
+          "duration": 45,
+          "notes": "5 each side • On all fours"
+        }
+      ]
+    },
+    {
+      "name": "Drills",
+      "intro": "Same floor spot, no kit needed. Keep the mat for the bridges.",
+      "type": "ACTIVATION",
+      "hrCapBpm": 140,
+      "exercises": [
+        {
+          "name": "Bodyweight Squats",
+          "reps": "10",
+          "weight": "BW",
+          "notes": "Under 140 • 3s down • Alt: sit to a bench and stand"
+        },
+        {
+          "name": "Glute Bridges",
+          "reps": "10",
+          "weight": "BW",
+          "notes": "2s hold at the top • Alt: 10 hip hinges, hands on hips"
+        }
+      ]
+    },
+    {
+      "name": "Block 1 • 4 Machines",
+      "intro": "Set both bike seats now. Ski on level 1, rower damper low.",
+      "type": "CONDITIONING",
+      "rounds": 2,
+      "restBetweenRounds": 180,
+      "hrCapBpm": 160,
+      "exercises": [
+        {
+          "name": "Regular Bike",
+          "duration": 150,
+          "notes": "Target 145-155 • Steady, short sentences • Alt: spin, upright or recumbent"
+        },
+        {
+          "name": "Ski Erg",
+          "duration": 150,
+          "notes": "Level 1 • Walk over counts • Finger complains? Use the rower or a bike"
+        },
+        {
+          "name": "Air Bike",
+          "duration": 150,
+          "notes": "Target 145-155 • Same steady pace, arms and legs • Alt: spin bike"
+        },
+        {
+          "name": "Rower",
+          "duration": 150,
+          "notes": "Out as you push, in as you slide forward • Loose fingers • Alt: second rower"
+        }
+      ]
+    },
+    {
+      "name": "Block 2 • Core",
+      "intro": "A mat and clear floor by the machines. Something soft under your elbow.",
+      "type": "ACCESSORY",
+      "rounds": 3,
+      "restBetweenRounds": 30,
+      "hrCapBpm": 155,
+      "exercises": [
+        {
+          "name": "Side Plank",
+          "duration": 45,
+          "notes": "20s each side, 5s to switch • Slow breaths • Alt: bottom knee on the floor"
+        },
+        {
+          "name": "Sit-Ups",
+          "reps": "10",
+          "weight": "BW",
+          "notes": "Out on the way up • Alt: 10 dead bugs if your core gives up"
+        }
+      ]
+    },
+    {
+      "name": "Cool-Down",
+      "intro": "A wall or bench for the couch stretch, then a mat.",
+      "type": "MOBILITY",
+      "section": "MAIN",
+      "exercises": [
+        {
+          "name": "Couch Stretch",
+          "duration": 90,
+          "notes": "45s each side • Let HR come down • Alt: half-kneeling hip flexor stretch"
+        },
+        {
+          "name": "Pigeon Stretch",
+          "duration": 90,
+          "notes": "45s each side • Alt: figure-4 on your back"
+        },
+        {
+          "name": "Pancake Stretch",
+          "duration": 60,
+          "notes": "Legs wide, fold from the hips • Aim: HR under 120 by the end • Alt: one leg at a time"
+        }
+      ]
+    }
+  ]
+}
