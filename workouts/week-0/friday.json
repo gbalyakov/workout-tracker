@@ -1,0 +1,168 @@
+{
+  "schema": 2,
+  "id": "w0-fri",
+  "name": "W0 Fri",
+  "date": "2026-12-18",
+  "subtitle": "DB RDL • Lat Pulldown • Rower",
+  "estimatedMinutes": 45,
+  "hrCapBpm": 165,
+  "blocks": [
+    {
+      "name": "Warm-Up • Rower",
+      "intro": "Rower, or the air bike if they're taken. Damper low, straps snug.",
+      "type": "ACTIVATION",
+      "hrCapBpm": 135,
+      "exercises": [
+        {
+          "name": "Easy Rower",
+          "duration": 180,
+          "notes": "Target 125-135 • Out as you push, in as you slide forward • Alt: air bike"
+        }
+      ]
+    },
+    {
+      "name": "Mobility",
+      "intro": "Clear floor space near the machines, with a mat if there's one.",
+      "type": "MOBILITY",
+      "hrCapBpm": 135,
+      "exercises": [
+        {
+          "name": "Seal → Down Dog Flow",
+          "duration": 60,
+          "notes": "5 reps • Slow breaths • Fist if the finger dislikes a flat hand"
+        },
+        {
+          "name": "World's Greatest Stretch",
+          "duration": 75,
+          "notes": "3 each side • Lunge, rotate, reach"
+        },
+        {
+          "name": "Hip 90-90 Switches",
+          "duration": 45,
+          "notes": "5 each side"
+        },
+        {
+          "name": "Thoracic Rotations",
+          "duration": 45,
+          "notes": "5 each side • On all fours"
+        }
+      ]
+    },
+    {
+      "name": "Drills",
+      "intro": "A mat near the dumbbell rack, so the RDLs start right after.",
+      "type": "ACTIVATION",
+      "hrCapBpm": 140,
+      "exercises": [
+        {
+          "name": "Glute Bridges",
+          "reps": "10",
+          "weight": "BW",
+          "notes": "Under 140 • 2s hold at the top • Alt: hip hinges only"
+        },
+        {
+          "name": "Hip Hinges",
+          "reps": "10",
+          "weight": "BW",
+          "notes": "Hands on hips, 3s down • Hips back, back flat • Stop before it rounds"
+        }
+      ]
+    },
+    {
+      "name": "Block 1 • DB RDL",
+      "intro": "10kg and 12.5kg dumbbell pairs, and a clear spot facing a mirror.",
+      "type": "STRENGTH",
+      "hrCapBpm": 160,
+      "exercises": [
+        {
+          "name": "DB Romanian Deadlift",
+          "reps": "15",
+          "rest": 75,
+          "setPlan": [
+            {
+              "weight": "10kg",
+              "notes": "Calibration • 3s down • Alt: 45° back extension, arms crossed"
+            },
+            {
+              "weight": "10-12.5kg",
+              "notes": "Knees soft, hips back, DBs to just below the knee • Target: 3 in the tank"
+            },
+            {
+              "weight": "10-12.5kg",
+              "notes": "Last set • In at top, hold down and up, out at top • Finger hurts? Stop"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Block 2 • Lat Pulldown",
+      "intro": "Long bar on the pulldown, 25kg on the stack. Thigh pad snug.",
+      "type": "STRENGTH",
+      "hrCapBpm": 155,
+      "exercises": [
+        {
+          "name": "Lat Pulldown",
+          "reps": "15",
+          "weight": "25kg",
+          "rest": 60,
+          "setPlan": [
+            {
+              "notes": "Shoulder-width grip • Pull to upper chest, 3s up • Alt: the other pulldown machine"
+            },
+            {
+              "notes": "Out as you pull, in as it rises • The finger sets the weight • Alt: straight-arm cable"
+            },
+            {
+              "notes": "Last set • Finger hurts? Stop and note it • Then walk to the rower"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Block 3 • Rower + Push-Ups",
+      "intro": "Rower with floor space beside it for push-ups. Damper low.",
+      "type": "CONDITIONING",
+      "rounds": 5,
+      "restBetweenRounds": 45,
+      "hrCapBpm": 155,
+      "exercises": [
+        {
+          "name": "Rower",
+          "duration": 90,
+          "notes": "Target 145-155 • Steady • Out as you push • Alt: ski erg level 1 or air bike"
+        },
+        {
+          "name": "Push-Ups",
+          "reps": "8",
+          "weight": "BW",
+          "notes": "Next to the rower • 2s down • Alt: knees once your form breaks"
+        }
+      ]
+    },
+    {
+      "name": "Cool-Down",
+      "intro": "A mat on the floor, then a bench for the prayer stretch.",
+      "type": "MOBILITY",
+      "section": "MAIN",
+      "exercises": [
+        {
+          "name": "Pancake Stretch",
+          "duration": 60,
+          "notes": "Legs wide, fold from the hips • Let HR come down • Alt: one leg at a time"
+        },
+        {
+          "name": "Frog Stretch",
+          "duration": 60,
+          "notes": "Knees wide, sit hips back • Alt: butterfly, sitting up"
+        },
+        {
+          "name": "Prayer Stretch",
+          "duration": 45,
+          "notes": "Kneel, elbows on a bench, palms together • Aim: HR under 120 • Alt: child's pose"
+        }
+      ]
+    }
+  ]
+}
