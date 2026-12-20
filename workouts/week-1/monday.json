@@ -1,0 +1,197 @@
+{
+  "schema": 2,
+  "id": "w1-mon",
+  "name": "W1 Mon",
+  "date": "2026-12-21",
+  "subtitle": "Back Squat • DB Press + Assisted Pull-Up • Ski",
+  "estimatedMinutes": 45,
+  "hrCapBpm": 165,
+  "blocks": [
+    {
+      "name": "Warm-Up • Rower",
+      "intro": "Rower, or the air bike if they're taken. Damper low, straps snug.",
+      "type": "ACTIVATION",
+      "hrCapBpm": 135,
+      "exercises": [
+        {
+          "name": "Easy Rower",
+          "duration": 180,
+          "notes": "Target 125-135 • Truly easy, it spiked last week • Alt: air bike"
+        }
+      ]
+    },
+    {
+      "name": "Mobility",
+      "intro": "Clear floor space near the machines, with a mat if there's one.",
+      "type": "MOBILITY",
+      "hrCapBpm": 135,
+      "exercises": [
+        {
+          "name": "Seal → Down Dog Flow",
+          "duration": 60,
+          "notes": "5 reps • Slow breaths • Fist if the finger dislikes a flat hand"
+        },
+        {
+          "name": "World's Greatest Stretch",
+          "duration": 75,
+          "notes": "3 each side • Lunge, rotate, reach"
+        },
+        {
+          "name": "Hip 90-90 Switches",
+          "duration": 45,
+          "notes": "5 each side"
+        },
+        {
+          "name": "Thoracic Rotations",
+          "duration": 45,
+          "notes": "5 each side • On all fours"
+        }
+      ]
+    },
+    {
+      "name": "Drills",
+      "intro": "Walk to the squat rack at the back. Bodyweight only, right beside it.",
+      "type": "ACTIVATION",
+      "hrCapBpm": 140,
+      "exercises": [
+        {
+          "name": "Bodyweight Squats",
+          "reps": "10",
+          "weight": "BW",
+          "notes": "Under 140 • 3s down • Brace each rep • Alt: sit to a bench and stand"
+        },
+        {
+          "name": "Reverse Lunges",
+          "reps": "5 each leg",
+          "weight": "BW",
+          "notes": "Step back, knee softly down • Alt: split squat hold, 20s each side"
+        }
+      ]
+    },
+    {
+      "name": "Block 1 • Back Squat",
+      "intro": "J-hooks just below shoulder height, clips ready, safety arms one notch below your bottom.",
+      "type": "STRENGTH",
+      "hrCapBpm": 160,
+      "exercises": [
+        {
+          "name": "Barbell Back Squat",
+          "reps": "10",
+          "rest": 90,
+          "setPlan": [
+            {
+              "weight": "20kg",
+              "notes": "Empty bar • Wide grip, hands open • Alt: hack squat 67kg or leg press"
+            },
+            {
+              "weight": "40kg",
+              "notes": "Calibration • 3s down, heels down • In at top, hold down and up, out at top"
+            },
+            {
+              "weight": "50-60kg",
+              "notes": "Add only if set 2 left 5+ in the tank • 60kg is this week's cap"
+            },
+            {
+              "weight": "50-60kg",
+              "notes": "Last set • Target: 3 in the tank • Write down the weight"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Block 2 • Press + Pull-Up",
+      "intro": "12.5kg dumbbells and a bench by the pull-up machine. Set its assistance first.",
+      "type": "STRENGTH",
+      "hrCapBpm": 155,
+      "exercises": [
+        {
+          "name": "Seated DB Press",
+          "reps": "10",
+          "weight": "12.5kg",
+          "rest": 60,
+          "notes": "Press 1/3 • Back supported, 3s down • Alt: machine shoulder press"
+        },
+        {
+          "name": "Assisted Pull-Up • Inside",
+          "reps": "8",
+          "weight": "Assist 65-70kg",
+          "rest": 60,
+          "notes": "Pull 1/3 • Palms facing • Calibration: less assist if 5+ left • Alt: pulldown 25kg"
+        },
+        {
+          "name": "Seated DB Press",
+          "reps": "10",
+          "weight": "12.5kg",
+          "rest": 60,
+          "notes": "Press 2/3 • In at top, hold down and up, out at top"
+        },
+        {
+          "name": "Assisted Pull-Up • Inside",
+          "reps": "8",
+          "weight": "Assist 65-70kg",
+          "rest": 60,
+          "notes": "Pull 2/3 • 3s down • Out as you pull, in on the way down • Hooks optional"
+        },
+        {
+          "name": "Seated DB Press",
+          "reps": "10",
+          "weight": "12.5kg",
+          "rest": 60,
+          "notes": "Press 3/3 • Last press set • Feet planted, core light"
+        },
+        {
+          "name": "Assisted Pull-Up • Wide",
+          "reps": "8",
+          "weight": "Assist +10kg",
+          "rest": 60,
+          "notes": "Pull 3/3 • Palms forward, wide • Pinch? Finish on the inside handles"
+        }
+      ]
+    },
+    {
+      "name": "Block 3 • Ski + Sit-Ups",
+      "intro": "Ski erg on level 1, with floor space beside it for sit-ups.",
+      "type": "CONDITIONING",
+      "rounds": 5,
+      "restBetweenRounds": 45,
+      "hrCapBpm": 155,
+      "exercises": [
+        {
+          "name": "Ski Erg",
+          "duration": 60,
+          "notes": "Level 1 • Target 145-155 • Finger dislikes it? Rower • Alt: rower, then air bike"
+        },
+        {
+          "name": "Sit-Ups",
+          "reps": "10",
+          "weight": "BW",
+          "notes": "Next to the ski • Out on the way up • Alt: 10 dead bugs if your core gives up"
+        }
+      ]
+    },
+    {
+      "name": "Cool-Down",
+      "intro": "A mat on the floor, then a bench for the prayer stretch.",
+      "type": "MOBILITY",
+      "section": "MAIN",
+      "exercises": [
+        {
+          "name": "Couch Stretch",
+          "duration": 90,
+          "notes": "45s each side • Let HR come down • Alt: half-kneeling hip flexor stretch"
+        },
+        {
+          "name": "Pigeon Stretch",
+          "duration": 90,
+          "notes": "45s each side • Alt: figure-4 on your back"
+        },
+        {
+          "name": "Prayer Stretch",
+          "duration": 45,
+          "notes": "Kneel, elbows on a bench, palms together • Aim: HR under 120 • Alt: child's pose"
+        }
+      ]
+    }
+  ]
+}
