@@ -50,7 +50,8 @@
     {
       "name": "Shoulder",
       "intro": "Same mat. One 1-2kg dumbbell and a rolled towel under your elbow.",
-      "type": "ACTIVATION",
+      "type": "ACCESSORY",
+      "section": "WARMUP",
       "hrCapBpm": 135,
       "exercises": [
         {
