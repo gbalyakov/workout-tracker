@@ -1,0 +1,217 @@
+{
+  "schema": 2,
+  "id": "w1-wed",
+  "name": "W1 Wed",
+  "date": "2026-12-23",
+  "subtitle": "Bench + Y-T-W + Row • Leg Curl • Air Bike",
+  "hrCapBpm": 165,
+  "blocks": [
+    {
+      "name": "Warm-Up • Rower",
+      "intro": "Rower, or the air bike if they're taken. Damper low, straps snug.",
+      "type": "ACTIVATION",
+      "hrCapBpm": 135,
+      "exercises": [
+        {
+          "name": "Easy Rower",
+          "duration": 180,
+          "notes": "Target 125-135 • Truly easy • Alt: air bike"
+        }
+      ]
+    },
+    {
+      "name": "Mobility",
+      "intro": "Clear floor space with a mat, if there's one free.",
+      "type": "MOBILITY",
+      "hrCapBpm": 135,
+      "exercises": [
+        {
+          "name": "Seal → Down Dog Flow",
+          "duration": 60,
+          "notes": "5 reps • Slow breaths • Fist if the finger dislikes a flat hand"
+        },
+        {
+          "name": "World's Greatest Stretch",
+          "duration": 75,
+          "notes": "3 each side • Lunge, rotate, reach"
+        },
+        {
+          "name": "Hip 90-90 Switches",
+          "duration": 45,
+          "notes": "5 each side"
+        },
+        {
+          "name": "Thoracic Rotations",
+          "duration": 45,
+          "notes": "5 each side • On all fours"
+        }
+      ]
+    },
+    {
+      "name": "Drills",
+      "intro": "At the bench. Empty bar on the rack, safeties below chest height.",
+      "type": "ACTIVATION",
+      "hrCapBpm": 140,
+      "exercises": [
+        {
+          "name": "Push-Up Plus",
+          "reps": "6",
+          "weight": "BW",
+          "notes": "2s down, spread your blades at the top • Alt: on fists or knees"
+        },
+        {
+          "name": "Barbell Bench Press",
+          "reps": "8",
+          "weight": "20kg",
+          "notes": "Empty bar, warm-up • 3s down • Alt: light dumbbells"
+        }
+      ]
+    },
+    {
+      "name": "Block 1 • Bench + Y-T-W + Row",
+      "intro": "30kg on the bar, 25kg on the cable, incline bench, light dumbbells.",
+      "type": "STRENGTH",
+      "hrCapBpm": 160,
+      "exercises": [
+        {
+          "name": "Barbell Bench Press",
+          "reps": "10",
+          "weight": "30kg",
+          "rest": 15,
+          "notes": "Round 1/3 • Feet planted, blades back, 3s down • Alt: DB bench 12.5-15kg or machine press"
+        },
+        {
+          "name": "Y-T-W",
+          "reps": "8 each",
+          "weight": "1-3kg",
+          "rest": 45,
+          "notes": "Round 1/3 • 8 of each letter, slow, thumbs up • Chest on the incline • Alt: just the Y, or light face pulls"
+        },
+        {
+          "name": "Seated Cable Row",
+          "reps": "15",
+          "weight": "25kg",
+          "rest": 60,
+          "notes": "Round 1/3 • V-handle • 1s squeeze, 3s back • Alt: machine row"
+        },
+        {
+          "name": "Barbell Bench Press",
+          "reps": "10",
+          "weight": "30kg",
+          "rest": 15,
+          "notes": "Round 2/3 • In at top, hold down and up, out at top"
+        },
+        {
+          "name": "Y-T-W",
+          "reps": "8 each",
+          "weight": "1-3kg",
+          "rest": 45,
+          "notes": "Round 2/3 • 8 of each letter • Bench weaker? Save the rest for after the last bench set"
+        },
+        {
+          "name": "Seated Cable Row",
+          "reps": "15",
+          "weight": "25kg",
+          "rest": 60,
+          "notes": "Round 2/3 • Out as you pull, in as you return • Can't get 15 clean? Row before Y-T-W"
+        },
+        {
+          "name": "Barbell Bench Press",
+          "reps": "10",
+          "weight": "30kg",
+          "rest": 15,
+          "notes": "Round 3/3 • Target: 3 in the tank"
+        },
+        {
+          "name": "Y-T-W",
+          "reps": "8 each",
+          "weight": "1-3kg",
+          "rest": 45,
+          "notes": "Round 3/3 • 8 of each letter • Slow beats heavy"
+        },
+        {
+          "name": "Seated Cable Row",
+          "reps": "15",
+          "weight": "25kg",
+          "rest": 60,
+          "notes": "Round 3/3 • Last row set • One more bench set after this"
+        },
+        {
+          "name": "Barbell Bench Press",
+          "reps": "10",
+          "weight": "30kg",
+          "notes": "Last set • 3 in the tank • Easy or not? Remember it for next week"
+        }
+      ]
+    },
+    {
+      "name": "Block 2 • Leg Curl",
+      "intro": "Seated version if there's one. Knees in line with the pivot, light weight.",
+      "type": "ACCESSORY",
+      "hrCapBpm": 155,
+      "exercises": [
+        {
+          "name": "Seated Leg Curl",
+          "reps": "10",
+          "weight": "Light",
+          "rest": 60,
+          "setPlan": [
+            {
+              "notes": "First time: set 1 is calibration • Alt: lying leg curl, or hamstring walkouts if no machine"
+            },
+            {
+              "notes": "Slow on the way back • Add a little only if 5+ were left"
+            },
+            {
+              "notes": "Last set • 3 in the tank • Note the machine type and weight"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Block 3 • Air Bike + Twists",
+      "intro": "Seat height set, small space beside the bike, light plate if wanted.",
+      "type": "CONDITIONING",
+      "rounds": 5,
+      "restBetweenRounds": 45,
+      "hrCapBpm": 155,
+      "exercises": [
+        {
+          "name": "Air Bike",
+          "duration": 60,
+          "notes": "Target 145-155 • Easy to moderate • Alt: ski erg on level 1, or rower"
+        },
+        {
+          "name": "Russian Twists",
+          "reps": "10 each side",
+          "weight": "BW",
+          "notes": "Feet down, chest tall • No room? Bike only • Alt: dead bugs, 5 each side"
+        }
+      ]
+    },
+    {
+      "name": "Cool-Down",
+      "intro": "Doorway or a rack upright, then the floor. Aim to leave under 120.",
+      "type": "MOBILITY",
+      "section": "MAIN",
+      "exercises": [
+        {
+          "name": "Doorway Chest Stretch",
+          "duration": 90,
+          "notes": "45s each side • Let HR come down • Alt: forearm on a rack upright"
+        },
+        {
+          "name": "Prayer Stretch",
+          "duration": 45,
+          "notes": "Kneel, elbows on a bench, palms together • Alt: child's pose"
+        },
+        {
+          "name": "Pigeon Stretch",
+          "duration": 90,
+          "notes": "45s each side • Alt: figure-4 on your back"
+        }
+      ]
+    }
+  ]
+}
