@@ -1,0 +1,23 @@
+{
+  "schema": 2,
+  "id": "w2-mon",
+  "name": "W2 Mon",
+  "date": "2026-12-28",
+  "subtitle": "TEST • Real plan coming",
+  "hrCapBpm": 165,
+  "blocks": [
+    {
+      "name": "Test Block",
+      "intro": "This is only a test. The real Monday workout replaces it later.",
+      "type": "MOBILITY",
+      "section": "MAIN",
+      "exercises": [
+        {
+          "name": "Slow Breathing",
+          "duration": 10,
+          "notes": "Test step, 10 seconds"
+        }
+      ]
+    }
+  ]
+}
