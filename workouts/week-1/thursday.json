@@ -58,6 +58,8 @@
           "name": "Side-Lying External Rotation",
           "reps": "10 each side",
           "weight": "1-2kg",
+          "rest": 30,
+          "lastSetRest": 0,
           "setPlan": [
             {
               "notes": "On your side, elbow bent and resting on the towel • Rotate up, slowly down • Alt: no weight"
