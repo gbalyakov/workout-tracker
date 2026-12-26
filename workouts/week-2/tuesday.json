@@ -1,0 +1,156 @@
+{
+  "schema": 2,
+  "id": "w2-tue",
+  "name": "W2 Tue",
+  "date": "2026-12-29",
+  "subtitle": "Boxes • 4 Machines • Core",
+  "hrCapBpm": 165,
+  "blocks": [
+    {
+      "name": "Warm-Up • Rower",
+      "type": "ACTIVATION",
+      "hrCapBpm": 135,
+      "exercises": [
+        {
+          "name": "Easy Rower",
+          "duration": 180,
+          "alt": "air bike"
+        }
+      ]
+    },
+    {
+      "name": "Mobility",
+      "type": "MOBILITY",
+      "hrCapBpm": 135,
+      "exercises": [
+        {
+          "name": "Seal → Down Dog Flow",
+          "duration": 60,
+          "alt": "cat-cow"
+        },
+        {
+          "name": "World's Greatest Stretch",
+          "duration": 75
+        },
+        {
+          "name": "Hip 90-90 Switches",
+          "duration": 45
+        },
+        {
+          "name": "Thoracic Rotations",
+          "duration": 45
+        }
+      ]
+    },
+    {
+      "name": "Drills",
+      "type": "ACTIVATION",
+      "hrCapBpm": 140,
+      "exercises": [
+        {
+          "name": "Bodyweight Squats",
+          "reps": "10",
+          "weight": "BW",
+          "alt": "sit to a bench, stand"
+        },
+        {
+          "name": "Calf Raises",
+          "reps": "10",
+          "weight": "BW",
+          "alt": "hold a wall"
+        }
+      ]
+    },
+    {
+      "name": "Block 1 • Boxes",
+      "type": "CONDITIONING",
+      "rounds": 5,
+      "restBetweenRounds": 60,
+      "hrCapBpm": 160,
+      "exercises": [
+        {
+          "name": "Box Step-Ups",
+          "reps": "5 each leg",
+          "weight": "30 inch box",
+          "alt": "24 inch box"
+        },
+        {
+          "name": "Box Jumps",
+          "reps": "5",
+          "weight": "24 inch box",
+          "alt": "squat jumps"
+        }
+      ]
+    },
+    {
+      "name": "Block 2 • Machines",
+      "type": "CONDITIONING",
+      "hrCapBpm": 165,
+      "exercises": [
+        {
+          "name": "Regular Bike",
+          "duration": 225,
+          "alt": "spin bike"
+        },
+        {
+          "name": "Ski Erg",
+          "duration": 225,
+          "weight": "Level 1",
+          "alt": "rower"
+        },
+        {
+          "name": "Air Bike",
+          "duration": 225,
+          "alt": "spin bike"
+        },
+        {
+          "name": "Rower",
+          "duration": 225,
+          "alt": "ski erg"
+        }
+      ]
+    },
+    {
+      "name": "Block 3 • Core",
+      "type": "ACCESSORY",
+      "rounds": 3,
+      "restBetweenRounds": 30,
+      "hrCapBpm": 150,
+      "exercises": [
+        {
+          "name": "Forearm Plank",
+          "duration": 45,
+          "alt": "plank on your knees"
+        },
+        {
+          "name": "Dead Bugs",
+          "reps": "5 each side",
+          "weight": "BW",
+          "alt": "heel taps"
+        }
+      ]
+    },
+    {
+      "name": "Cool-Down",
+      "type": "MOBILITY",
+      "section": "MAIN",
+      "exercises": [
+        {
+          "name": "Couch Stretch",
+          "duration": 90,
+          "alt": "kneeling hip stretch"
+        },
+        {
+          "name": "Calf Stretch",
+          "duration": 90,
+          "alt": "heels off a plate"
+        },
+        {
+          "name": "Frog Stretch",
+          "duration": 45,
+          "alt": "butterfly stretch"
+        }
+      ]
+    }
+  ]
+}
