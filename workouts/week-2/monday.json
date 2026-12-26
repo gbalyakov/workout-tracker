@@ -63,7 +63,7 @@
     },
     {
       "name": "Block 1 • Back Squat",
-      "tip": "60kg again. Stop the set when your lower back takes over.",
+      "tip": "Last 2 sets at 60kg again. Stop when your lower back takes over.",
       "type": "STRENGTH",
       "hrCapBpm": 160,
       "exercises": [
@@ -95,7 +95,7 @@
     },
     {
       "name": "Block 2 • Pull-Up + Press",
-      "tip": "Wide first. Getting stuck? Finish the set on the inside handles.",
+      "tip": "Pull-ups: wide first. Stuck? Finish the set on the inside handles.",
       "type": "STRENGTH",
       "hrCapBpm": 155,
       "exercises": [
@@ -233,6 +233,11 @@
       "section": "MAIN",
       "exercises": [
         {
+          "name": "Pigeon Stretch",
+          "duration": 90,
+          "alt": "figure-4 on your back"
+        },
+        {
           "name": "Prayer Stretch",
           "duration": 45,
           "alt": "child's pose"
@@ -241,11 +246,6 @@
           "name": "Couch Stretch",
           "duration": 90,
           "alt": "kneeling hip stretch"
-        },
-        {
-          "name": "Pigeon Stretch",
-          "duration": 90,
-          "alt": "figure-4 on your back"
         }
       ]
     }

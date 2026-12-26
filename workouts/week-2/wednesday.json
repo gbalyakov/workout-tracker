@@ -63,7 +63,7 @@
     },
     {
       "name": "Block 1 • Bench + Y-T-W",
-      "tip": "Set 3 gets ugly? Go back to 30kg for set 4.",
+      "tip": "Bench: set 3 gets ugly? Go back to 30kg for set 4.",
       "type": "STRENGTH",
       "hrCapBpm": 160,
       "exercises": [
@@ -79,7 +79,7 @@
           "reps": "8 each",
           "weight": "2kg",
           "rest": 60,
-          "alt": "just the Y"
+          "alt": "on a mat, no weight"
         },
         {
           "name": "Barbell Bench Press",
@@ -93,7 +93,7 @@
           "reps": "8 each",
           "weight": "2kg",
           "rest": 60,
-          "alt": "just the Y"
+          "alt": "on a mat, no weight"
         },
         {
           "name": "Barbell Bench Press",
@@ -107,7 +107,7 @@
           "reps": "8 each",
           "weight": "2kg",
           "rest": 60,
-          "alt": "just the Y"
+          "alt": "on a mat, no weight"
         },
         {
           "name": "Barbell Bench Press",
